@@ -63,7 +63,8 @@ The record is filled first and entered into Trail OS from there. When the record
 3. **Export the record graph** to `kit-record.json`.
 4. **Copy the `TK01-*` pages in `templates/trail-kit/`** (the v2 template; see its README) to a new folder, renumber every identifier, and fill the layout from the record. The nonprofit edition still starts from `trail-kit-nonprofit/` until it is rebuilt to v2.
 5. **Click through every step in a practice org first.** No menu path, button label or "you should see" line is written from memory or from documentation alone. Capture a screenshot of each screen, number it in the kit's `Build screenshots` folder, and log it in the production record.
-6. **Write the prose.** The record gives you the skeleton; the voice is still yours.
+5a. **Walkthrough before voices.** Run the whole kit start to finish in a fresh practice org and screen-record it, one clip per section (test data, Build 1-5, 6-11, 12-16, Test). Correct the pages and scripts to match the screens. Only then record Penny's narration. A segment covering a step that hasn't been walked through on film waits. When a later fix changes a recorded line, change the voice node's text in the same step as re-recording it.
+6. **Write the prose.** The record gives you the skeleton; the voice is still yours. Check every page's fit with the real fonts (Poppins, Open Sans) loaded, never fallbacks: content must clear the footer.
 7. **Run the pre-print checklist** below.
 8. **Attach the finished PDF** back to the Product2 record as a ContentVersion, tagged with `Version__c`.
 
