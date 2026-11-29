@@ -260,6 +260,56 @@ Build With Me: beats 1 and 3, the kit's screen recording, then beats 4, 6 and 7.
 
 **Thumbnail series.** All kit media covers share one layout: cream #FBF7F0, the deep teal #2F6F7E trail line, Penny on the right, open space for a title added in Canva per kit. 90-second video: CI0243 (1920 x 1080 JPG). Build With Me: CI0312, Penny with a laptop, 1920 x 1080 JPG. Audio companion: CI0313, Penny with headphones, 3000 x 3000 JPG. The art never changes between kits; only the title text does. The older studio stills (08 to 14 and A-series, marked "Cataloged still; check") are not used in kits until they're reviewed against the current Penny.
 
+## Build With Me video: the Penny's Expedition layout pack
+
+Every Build With Me video is assembled in Descript (Transition's Drive) on the **Penny's Expedition** layout pack. It uses the "Trail" look: cream and Trail Green grounds, Sky Blue topographic contour lines, layered hills (Sky Blue, Deep Teal, Trail Green), a dashed trail-progress line with Clay waypoints, and Penny in cream-bordered frames. Fonts are Poppins (headings) and Open Sans (body and captions), uploaded to the pack as .ttf files because the Descript plan has no Brand Studio. Sun Amber appears once, on the end card button.
+
+### Layouts and what each must be given
+
+| Purpose | Layout | Must be filled with |
+| --- | --- | --- |
+| Opening title | Trail Intro | Kit title, learning outcome, welcoming Penny portrait, the pacing line "Pause after each step, or play at 0.75x." |
+| Lesson overview or section start (the 7 Penny beats) | Trail Beat | Section title, short supporting line, matching trail illustration |
+| Penny introduces a build step | Beat With Video | Short title, pointing Penny portrait or a chosen motion clip (audio muted) |
+| A concept explained beside Penny | Guide Camera | Explanation text, Penny presenter image |
+| Software demonstration | Step Screen | The real screen recording or screenshot, "Step N" label, the instruction, an accurate progress label ("Build · 6 of 16") |
+| Planning or evidence page | Kit Page | The kit page image, zoomed one section at a time, plus the instruction |
+| Compare a result or show a checklist | Side By Side | Result screenshot, expected outcome or checklist text |
+| Troubleshooting section card | Classic Beat | Troubleshooting title, short supporting text |
+| Closing milestone and next step | Trail Outro | Celebrating Penny cut-out, closing line, the exact call to action with the kit page's short URL and QR code |
+
+A screen layout always gets a real lesson visual: never a blank slot, never a picture of the layout itself. A Penny illustration can sit beside a demonstration but never replaces the Salesforce screen when the viewer needs to see it. Don't use Giving Tuesday or donor assets in Trail Kit videos. Penny assets: welcoming portrait to open, pointing for guidance, celebrating to close; other scenes by their reuse note under the Penny Content Topic (CT059).
+
+### The production handoff (required before assembly)
+
+Assembly guesses cause rework, so every video starts from a complete handoff. "Apply the pack" is never enough on its own.
+
+1. **Video specification:** title, kit number, learning outcome, 1920 x 1080, layout pack Penny's Expedition.
+2. **Final audio:** the approved ElevenLabs takes, numbered by section, with which take is approved.
+3. **Matching transcript:** the exact words in the delivered audio, by section, never an earlier script draft.
+4. **Scene manifest:** one entry per scene, using the fields below.
+5. **Media files:** the actual files (Penny images, screen recordings, screenshots, kit page images), never folder links alone.
+6. **Audio rules:** timing is locked. No narration cuts, regeneration, pause removal, speed changes or added length without approval. Visuals fit the audio. Motion clip audio stays muted.
+7. **Completion checklist:** no placeholders, missing images, sample copy, unreadable crops, caption collisions or unintended audio; progress labels correct; narration timing unchanged.
+
+Scene manifest fields (write "none required" for an empty area, never leave it blank):
+
+```text
+SCENE: 01 - Welcome
+BOUNDARY: Start: beginning of narration | End: after "Ready to start?"
+LAYOUT: Penny's Expedition / Trail Intro
+ON-SCREEN TEXT: Eyebrow: TRAIL KIT 01 · EINSTEIN ACTIVITY CAPTURE | Title: Build With Me | Line: <learning outcome>
+PENNY ASSET: Penny_Welcoming_Portrait_1024.png
+LESSON VISUAL: none required
+SOURCE IN/OUT: none required
+CAPTIONS: synchronized narration; keep clear of the title and Penny
+AUDIO: approved narration unchanged; no added audio
+```
+
+Timestamps come from the final audio's measured durations, never estimates from the script. When timing isn't measured, use a unique opening and closing phrase from the transcript.
+
+Keep text, captions and layout graphics as editable layers in Descript. Never bake them into a full-video render. Recurring Penny elements are saved in the pack as fixed layers ("Keep as is"), and lesson visuals as placeholders ("Turn into placeholder"). Images added to one video don't update the reusable pack.
+
 ## Delivery and support
 
 Etsy delivers only the Start Here PDF. Everything else (full kit PDF, test data, videos, audio, updates) lives on the kit page behind an access code, separate from the product code. Order or download problems go to Etsy Messages. A problem in the kit goes to the kit page's Report an issue form, which reaches support@transitiontrails.org and opens a Problem case. The kit never promises one-on-one help.
