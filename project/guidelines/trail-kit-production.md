@@ -239,7 +239,7 @@ Every kit's Etsy listing has a title of at most 140 characters, a description, a
 | When it goes wrong | CI0237 Scene 06 Pause and try again | Banner |
 | Prove it | CI0293 Scene 04 Teach it back | Banner between the 90-second script and Penny's note |
 | Go-live checklist | CI0241 Scene 08 Mark the milestone | Banner |
-| Reflection | Scene 09 Look back on the trail (to make) | Banner or sidebar |
+| Reflection | CI0309 Scene 09 Look back on the trail | Sidebar, 140 px tall, above Your notes |
 | Next trail | CI0244 Celebrating with a trail map (1024, transparent PNG) | 150 px, beside the closing checklist |
 | Kit page and video | CI0243 90-second thumbnail (cream JPG); CI0298 transparent version for layering | Not printed |
 
@@ -257,7 +257,7 @@ Banners are the 1920 x 1080 scene stills, exported at 1200 px wide JPG, set full
 
 Build With Me: beats 1 and 3, the kit's screen recording, then beats 4, 6 and 7. The 90-second video opens on beat 6. The audio companion opens on beat 1 and closes on beat 7. Only the screen recording and the kit-specific narration change per kit.
 
-**Thumbnail series.** All kit media covers share one layout: cream #FBF7F0, the deep teal #2F6F7E trail line, Penny on the right, open space for a title added in Canva per kit. 90-second video: CI0243 (1920 x 1080 JPG). Build With Me: Penny with a laptop, 1920 x 1080 JPG. Audio companion: Penny with headphones, 3000 x 3000 JPG. The art never changes between kits; only the title text does. The older studio stills (08 to 14 and A-series, marked "Cataloged still; check") are not used in kits until they're reviewed against the current Penny.
+**Thumbnail series.** All kit media covers share one layout: cream #FBF7F0, the deep teal #2F6F7E trail line, Penny on the right, open space for a title added in Canva per kit. 90-second video: CI0243 (1920 x 1080 JPG). Build With Me: CI0312, Penny with a laptop, 1920 x 1080 JPG. Audio companion: CI0313, Penny with headphones, 3000 x 3000 JPG. The art never changes between kits; only the title text does. The older studio stills (08 to 14 and A-series, marked "Cataloged still; check") are not used in kits until they're reviewed against the current Penny.
 
 ## Delivery and support
 
