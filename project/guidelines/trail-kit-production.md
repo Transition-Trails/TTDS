@@ -308,7 +308,69 @@ AUDIO: approved narration unchanged; no added audio
 
 Timestamps come from the final audio's measured durations, never estimates from the script. When timing isn't measured, use a unique opening and closing phrase from the transcript.
 
-Keep text, captions and layout graphics as editable layers in Descript. Never bake them into a full-video render. Recurring Penny elements are saved in the pack as fixed layers ("Keep as is"), and lesson visuals as placeholders ("Turn into placeholder"). Images added to one video don't update the reusable pack.
+### Assembly: Claude renders the picture, Descript finishes
+
+Decided Nov 29, 2026, after a Descript AI editor build of Kit 01 shifted scenes, lost captions and cost about 290 credits. The AI editor works for about 10 minutes per run, keeps no memory between runs and numbers scenes by position, so it can't be trusted to place 49 scenes.
+
+1. Claude renders every scene from the handoff in the Penny's Expedition design (same colors, fonts, trail line, hills and Penny frames), timed from the narration transcript's word timings, and checks every frame.
+2. The finished picture goes into a new Descript composition, muted, on an overlay track. The locked narration sequence goes on the script track.
+3. One short AI editor run adds captions in the bottom 180 px and fixes transcript wording. Captions are the only editable layer.
+4. Slide text is part of the picture. A wording change means Claude re-renders that slide, which takes minutes.
+
+The Descript layout pack stays the reference for the look and for videos built by hand. When a video is built in Descript by hand, keep text and layout graphics as editable layers, save recurring Penny elements as fixed layers ("Keep as is") and lesson visuals as placeholders ("Turn into placeholder").
+
+
+## YouTube publishing standard
+
+Every Transition Trails video gets a publish sheet built from this template. Claude fills it from the video's Content Item and transcript. Angela pastes it into Descript's YouTube export (web app) or into YouTube Studio. Nothing goes Public without her OK.
+
+### Title
+- Pattern: `[Series]: [Outcome] | [Kit or trail]`
+- 70 characters or fewer, so it isn't cut off in search.
+- Example: `Build With Me: Turn On Einstein Activity Capture in Salesforce | Trail Kit 01`
+
+### Description (always in this order)
+1. **Hook:** one or two sentences. What you'll do and what you leave with.
+2. **Pace line (Build With Me only):** `Pause after each step, or play at 0.75x.`
+3. **Kit link:** `Get the kit: [kit page URL]`
+4. **Chapters:** one line per Penny beat, starting with `0:00`, in `m:ss Title` format. At least three chapters, each at least 10 seconds long.
+5. **Standard footer** (same on every video):
+
+```
+About Transition Trails
+Transition Trails is a Texas 501(c)(3) nonprofit that teaches tech skills that pay the bills.
+Learn more: https://transitiontrails.org
+Support our learners: https://transitiontrails.org/donate
+Questions or a problem with a kit: support@transitiontrails.org
+```
+
+6. **Affiliate note:** only when the description has affiliate links: `Some links above are affiliate links. Transition Trails may earn a small commission at no extra cost to you.`
+
+### Upload settings
+| Setting | Standard |
+| --- | --- |
+| Tags (base, always) | Transition Trails, Salesforce admin, Salesforce tutorial, career change, Trail Kit |
+| Tags (per video) | 5 to 8 for the topic, e.g. Einstein Activity Capture, Salesforce setup |
+| Category | Education |
+| Video language | English |
+| Audience | No, it's not made for kids |
+| Visibility | Unlisted until Angela approves, then Public |
+| Playlist | One per series: Trail Kits, Build With Me Foundations |
+| Thumbnail | 1280 x 720, 16:9, JPG or PNG, added in YouTube Studio (Descript thumbnails don't carry over) |
+| Captions | Descript captions in the picture; also upload the SRT in YouTube Studio when available |
+
+### Record keeping
+- The YouTube link goes on the video's Content Item in Salesforce, with the publish date.
+- The publish sheet is added to the Content Item's details.
+
+### Two ways to upload
+- **Descript export to YouTube:** web app only, and only for the channel owner (Brand and shared-access channels aren't supported). Paste the publish sheet into the export panel. YouTube Studio upload defaults do not apply to this route.
+- **YouTube Studio upload:** download the MP4 from Descript and upload it. The channel's upload defaults (below) fill in the standard fields automatically.
+
+### YouTube Studio upload defaults (set once)
+YouTube Studio → Settings → Upload defaults.
+- **Basic info:** Title blank. Description: the standard footer above. Visibility: Unlisted. Tags: the base tags.
+- **Advanced settings:** Category Education. Video language English. Leave the license and comments settings as the channel has them.
 
 ## Delivery and support
 
