@@ -323,7 +323,9 @@ The Descript layout pack stays the reference for the look and for videos built b
 
 ## YouTube publishing standard
 
-Every Transition Trails video gets a publish sheet built from this template. Claude fills it from the video's Content Item and transcript. Angela pastes it into Descript's YouTube export (web app) or into YouTube Studio. Nothing goes Public without her OK.
+Every Transition Trails video gets a publish sheet built from this template. Claude fills it from the video's Content Item and transcript. Angela pastes it into Descript's YouTube export (web app) or into YouTube Studio.
+
+**Paid kit videos stay Unlisted for good.** Build With Me, the 90-second video and the audio companion are part of what buyers pay for, so they are never made Public. Unlisted keeps them out of search, the channel page and recommendations; they are linked only from the code-gated kit page. Unlisted is not private: anyone holding the link can watch or share it, so the link never appears on Etsy, social posts or public pages. Only marketing videos (trailers, teasers, short clips that sell a kit) go Public, and only with Angela's OK.
 
 ### Title
 - Pattern: `[Series]: [Outcome] | [Kit or trail]`
@@ -355,13 +357,13 @@ Questions or a problem with a kit: support@transitiontrails.org
 | Category | Education |
 | Video language | English |
 | Audience | No, it's not made for kids |
-| Visibility | Unlisted until Angela approves, then Public |
+| Visibility | Paid kit videos: Unlisted, permanently. Marketing videos (trailers, teasers): Unlisted until Angela approves, then Public |
 | Playlist | One per series: Trail Kits, Build With Me Foundations |
 | Thumbnail | 1280 x 720, 16:9, JPG or PNG, added in YouTube Studio (Descript thumbnails don't carry over) |
 | Captions | Descript captions in the picture; also upload the SRT in YouTube Studio when available |
 
 ### Record keeping
-- The YouTube link goes on the video's Content Item in Salesforce, with the publish date.
+- The YouTube link goes on a Content Item Publication record (Platform YouTube, Location = the link, Date Uploaded). Status Published means it's live where it belongs: on the kit page for a paid video, public for a marketing video.
 - The publish sheet is added to the Content Item's details.
 
 ### Two ways to upload
