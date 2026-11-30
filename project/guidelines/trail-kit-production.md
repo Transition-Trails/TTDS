@@ -316,6 +316,7 @@ Decided Nov 29, 2026, after a Descript AI editor build of Kit 01 shifted scenes,
 2. The finished picture goes into a new Descript composition, muted, on an overlay track. The locked narration sequence goes on the script track.
 3. One short AI editor run adds captions in the bottom 180 px and fixes transcript wording. Captions are the only editable layer.
 4. Slide text is part of the picture. A wording change means Claude re-renders that slide, which takes minutes.
+5. The renderer lives in this repo at `tools/bwm-render/` (shot list, renderer, assembler). Each kit gets its own shot list.
 
 The Descript layout pack stays the reference for the look and for videos built by hand. When a video is built in Descript by hand, keep text and layout graphics as editable layers, save recurring Penny elements as fixed layers ("Keep as is") and lesson visuals as placeholders ("Turn into placeholder").
 
