@@ -111,6 +111,8 @@ Product code is `TK-<nn>-<FEATURE>`, plus `-NP` for the nonprofit edition: `TK-0
 
 Every identifier inside a kit carries the number too — `image-slot` ids (`kit01-shot-step1`, `kit01np-cover-front`), coupon codes, and URLs. When cloning a kit, renumber all of them; a stale id is invisible in print but collides with the kit it was copied from, so two kits would share dropped screenshots.
 
+**Collections and certifications.** A kit belongs to one named **collection** (the first covers the standard features of a sales or service org; later ones cover areas such as Experience Cloud) and can map to one or more **Salesforce certifications** it prepares the buyer for. Both are attributes on the kit's Product2 record (a Trail Kit Collection picklist and a Certification multi-select), never part of the number. The store groups kits by collection and filters by certification, so a certification path is a filter across collections, not a separate numbering.
+
 Do not skip numbers to imply a bigger catalog. Kit 01 shipping alone is honest; Kit 07 shipping alone tells a buyer six things are missing.
 
 ## Shared inserts
