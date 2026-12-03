@@ -148,7 +148,7 @@ A Trail Kit is a **Product2 record with a companion set of content**, not a PDF 
 | Kit PDF | Generated from the template. Never hand-edited. |
 | Build With Me video | Chaptered to match the numbered build steps exactly. |
 | **Test data CSVs** | Required on every kit. Delivered on the kit page, behind the access code. |
-| Start Here PDF | The only file Etsy delivers: access code, kit page link and QR, what to do first, where to get help. Template: `Trail-Kit-Start-Here-Template.docx`. |
+| Start Here PDF | One of the two files Etsy delivers, with the full kit PDF: access code, kit page link and QR, what to do first, where to get help. Template: `Trail-Kit-Start-Here-Template.docx`. |
 | Penny's "Explain it in 90 seconds" video | Penny models the 90-second portfolio story; QR on the Prove it page. |
 | Landing page | Every QR destination resolves from a field on the kit’s Product2 record — see below. |
 | Shared inserts | Referenced from `templates/`, never copied into the kit. |
@@ -220,13 +220,21 @@ The learner edition additionally carries a career page ("why this makes you empl
 - [ ] Prohibited terms swept, test data included: Trailhead (except naming Trailhead Playground), Trailblazer (except Trailblazer Community), Ohana, Ranger, Expedition.
 - [ ] Penny: one sentence, then one question; labeled "Penny, your trail guide"; never interactive; no program benefits in the kit.
 - [ ] Sun Amber used once per kit, on the closing call to action.
-- [ ] Content Item records created for the kit and its Etsy listing.
+- [ ] Content Item records created for the kit and its Etsy listing, each linked to the edition's Product2 (see Salesforce launch records).
 
 ## Listing and media standard
 
 Every kit's Etsy listing has a title of at most 140 characters, a description, and 13 tags of at most 20 characters each. Set the price in Etsy, never in the description, so the founding price can change without an edit. End the description with "Transition Trails is not affiliated with or endorsed by Salesforce."
 
-**Five listing images**, in this order: cover · what's inside · plan, test, prove · who it's for · mission. Each is **2667 x 2000 pixels, 4:3 landscape, JPG**, painterly with visible brushstrokes, golden-hour light, a diverse cast, no text and no logos. Kit 01's set is the reference look. Every image prompt states its size and aspect ratio inside the prompt text.
+**Listing photos show the real kit.** They're built from the rendered kit pages, not generated scenes, so a buyer sees exactly what they get. Seven Etsy photos, **2667 x 2000 pixels, 4:3 landscape, JPG**, named `tk-NN_etsy-NN-<what>.jpg`, uploaded in this order: cover · what's inside (every page) · Plan, Build, Test, Prove · Build · read it, watch it, listen along (the extras) · who it's for · mission. Cream ground, Poppins headlines with one Clay accent phrase, short bullets, page mockups with a soft shadow, the Trail Green edge band and the footer line `TRANSITION TRAILS · TRAIL KIT NN · <FEATURE>`. Penny and the trail scene stills from the standard set are the only illustrations.
+
+- **The cover must survive Etsy's crops.** Etsy shows the first photo as a square, and narrower still on phones, so the kit cover and its title sit inside the middle 60% of the width. Check the square and portrait crops before uploading.
+- **Never show the Start Here page or anything with an access code** in any photo or video.
+- **Listing video:** 5 to 15 seconds, 1440 x 1080, H.264, no sound (Etsy plays it muted), a slow-zoom slideshow of the listing photos with short crossfades. It's placed second, right after the cover.
+- **Website store photos** use the same pages and layout at 2400 x 1800 webp, named `tk-NN_store-NN-<what>.webp`, nine in this order: cover · what's inside · plan · build · test · prove · extras · who it's for · mission. Each one has alt text under about 110 characters, kept in `tk-NN_store-alt-text.json`.
+- Kit 01's sets are the reference: Drive, Trail Kit 01 › Final Kit › etsy and › store.
+
+**Etsy delivery and description.** The download is two files: the Start Here PDF and the full kit PDF, so buyers have the main product inside Etsy even if they never open the kit page. The description follows one order: a one-line hook · who made it (Transition Trails, a 501(c)(3)) · HOW IT WORKS (download from Purchases & Reviews in a web browser, because the Etsy app can't download; open Start Here for the link and code; follow the kit; use the kit page) · IN YOUR DOWNLOAD · ON YOUR KIT PAGE · WHO IT'S FOR · WHAT YOU NEED · GOOD TO KNOW (licence, support routes, not affiliated). Etsy's note to buyers for digital items is one note for the whole shop, so it stays general. Each edition has its own listing, because Etsy gives every buyer of a listing the same files whatever variation they pick. The working steps are in the trail-kit-etsy-listing skill.
 
 **Penny visuals** are shared by every kit. Each one is a Content Item under the Salesforce Content Topic **Penny** (CT059), with its Drive link and a note on when to reuse it; the files live in the Penny assets folder, subfolder **Trail Kits** (https://drive.google.com/drive/folders/1QM8kid2yAdIHMM_PT5nAfVJWcjnoWumE). Check the topic first, then the folder, and make only what's missing. New Penny images are generated from `Penny_Welcoming_Portrait_1024.png` as the reference, and each new one gets its own Content Item under CT059.
 
@@ -400,13 +408,31 @@ Every kit edition ships as one package that is uploaded to the website in a sing
 - **Slugs:** `tk-NN` for the Learner edition, `tk-NN-np` for Nonprofit, and a short code for resources (`tk-27-adm`).
 - **Uploading:** open the kit in /admin/kits, use **Upload kit package**, check the summary (photos, preview video, downloads, audio, portrait, anything skipped) and Save. The site measures sizes and writes the Files, Audio and Photo JSON. The JSON boxes under Advanced are a fallback only.
 - **Versions:** the package name has no version, so links never change; an update re-uploads the same name. The version lives in the kit's Version and Updated date fields and in the Drive master copy.
-- **Drive master copy:** the kit's `Trail Kit NN` folder mirrors the package, with versioned names: `TK-NN-ABBR[-NP]_<Edition>_v<version>_<Part>.<ext>`, for example `TK-01-EAC_Learner_v1.0_Full-Kit.pdf` and `TK-01-EAC_v1.0_Audio-01_Welcome.mp3`.
+- **Drive master copy:** every finished file is saved, as soon as it's approved, in the kit's `Trail Kit NN › Final Kit` folder, which mirrors the package with versioned names (`TK-NN-ABBR[-NP]_<Edition>_v<version>_<Part>.<ext>`, for example `TK-01-EAC_Learner_v1.0_Full-Kit.pdf` and `TK-01-EAC_v1.0_Audio-01_Welcome.mp3`). The layout is always the same:
+  - `Final Kit/`: the full kit PDF for each edition
+  - `downloads/`: Start Here per edition, templates, the test data CSV and the kit page portrait
+  - `audio/`: the audio companion tracks
+  - `store/`: website store photos and their alt text JSON
+  - `etsy/`: Etsy photos and the listing video
+  - `media/`: finished kit videos under their Content Item names
+  Working material stays in the kit's other folders. A new version is a new file; nothing is overwritten or deleted without Angela's OK.
 - **Check before handing over:** every file opens, every name carries the right slug, and the store photos show this kit. Store photos are real images of what's included, never the paid PDFs.
 - **Kits made before this standard** (TK-01) keep their existing storage keys; new uploads for them follow the prefix rule.
 
+## Salesforce launch records
+
+A kit becomes a product in TTProd, and these records are kept current while it's built, not only at the end.
+
+- **Product2, one per edition** (`TK-NN-ABBR`, `TK-NN-ABBR-NP`): Family Digital Product, Delivery Type Download, Access Duration Lifetime, Audience Public. Price book entries: Trail Kits Founding (founding price), Standard and Digital Products (regular price). Content Delivery Status moves Draft → Building → Ready → Live. At launch: Active, Live, Learner Access Enabled, Availability Date, Storefront URL (the Etsy listing) and Fulfillment Notes (prices, Etsy link, download files, kit page, Drive master folder). An edition stays inactive until its own kit page and listing exist.
+- **One product build Case per edition** is the overarching request: Business Change, Feature Request, Product = the edition. Subject `New product: Trail Kit NN <Feature> (<Edition>): build, marketing and launch`, with a BUILD / SALES CHANNELS / MARKETING / OPEN checklist that names Content Items. Every other Case about the kit points to it as its parent. The product isn't officially live until the list, marketing included, is done. Kit 01 Learner: Case 00001344. Cases about Trail Kits in general point to the TK-CATALOG product.
+- **Content Items** for everything the buyer or the public gets: kit PDF per edition, Start Here, each video, the audio companion, test data, each template, the Etsy listing images and video, and the Etsy listing description and download files. Format, Length (minutes or words), Status, Content Location (the Drive master), Summary, and the Etsy link in Content Details.
+- **Product Content Items** link each Content Item to the edition in buyer order: Required for the kit PDF, Start Here, Build With Me and test data; Access Level Standard for buyer content and Internal Only for marketing.
+- **Content Item Publications** record each channel (YouTube, Etsy). Etsy isn't a Platform value yet (requested in Case 00001290 item 6); until it is, the Etsy link goes in Content Details.
+- **Org changes go through a Case** (the open Content Item changes Case or a new Platform Change Case), never straight into setup.
+
 ## Delivery and support
 
-Etsy delivers only the Start Here PDF. Everything else (full kit PDF, test data, videos, audio, updates) lives on the kit page behind an access code, separate from the product code. Order or download problems go to Etsy Messages. A problem in the kit goes to the kit page's Report an issue form, which reaches support@transitiontrails.org and opens a Problem case. The kit never promises one-on-one help.
+Etsy delivers the Start Here PDF and the full kit PDF. Everything else (test data, templates, videos, audio, updates) lives on the kit page behind an access code, separate from the product code. Order or download problems go to Etsy Messages. A problem in the kit goes to the kit page's Report an issue form, which reaches support@transitiontrails.org and opens a Problem case. The kit never promises one-on-one help.
 
 ---
 
