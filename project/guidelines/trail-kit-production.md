@@ -377,6 +377,33 @@ YouTube Studio → Settings → Upload defaults.
 - **Basic info:** Title blank. Description: the standard footer above. Visibility: Unlisted. Tags: the base tags.
 - **Advanced settings:** Category Education. Video language English. Leave the license and comments settings as the channel has them.
 
+## Kit package and file naming
+
+Every kit edition ships as one package that is uploaded to the website in a single step. File names carry the kit page slug, so a file can't end up on the wrong kit: /admin/kits rejects any file whose prefix doesn't match the kit being edited.
+
+```
+<slug>/
+  store/      <slug>_store-01-cover.webp … <slug>_store-NN-<what>.webp, <slug>_store-preview.mp4
+  downloads/  <slug>_full-kit.pdf, <slug>_start-here.pdf, <slug>_it-approval-request.pdf, other <slug>_*.pdf|csv
+  audio/      <slug>_audio-01.mp3 … <slug>_audio-NN.mp3
+  media/      <slug>_penny-portrait.png
+```
+
+| Prefix pattern | Goes to | Visibility |
+|---|---|---|
+| `<slug>_store-NN-*` (image) | Store gallery, in NN order; 01 is the cover | Public |
+| `<slug>_store-preview.mp4` | Store preview video | Public |
+| `<slug>_*.pdf`, `<slug>_*.csv` | Kit page downloads | Private, unlocked buyers only |
+| `<slug>_audio-NN.mp3` | Audio companion, track NN | Private, in-page player only |
+| `<slug>_penny-portrait.*` | Kit page portrait | Private |
+
+- **Slugs:** `tk-NN` for the Learner edition, `tk-NN-np` for Nonprofit, and a short code for resources (`tk-27-adm`).
+- **Uploading:** open the kit in /admin/kits, use **Upload kit package**, check the summary (photos, preview video, downloads, audio, portrait, anything skipped) and Save. The site measures sizes and writes the Files, Audio and Photo JSON. The JSON boxes under Advanced are a fallback only.
+- **Versions:** the package name has no version, so links never change; an update re-uploads the same name. The version lives in the kit's Version and Updated date fields and in the Drive master copy.
+- **Drive master copy:** the kit's `Trail Kit NN` folder mirrors the package, with versioned names: `TK-NN-ABBR[-NP]_<Edition>_v<version>_<Part>.<ext>`, for example `TK-01-EAC_Learner_v1.0_Full-Kit.pdf` and `TK-01-EAC_v1.0_Audio-01_Welcome.mp3`.
+- **Check before handing over:** every file opens, every name carries the right slug, and the store photos show this kit. Store photos are real images of what's included, never the paid PDFs.
+- **Kits made before this standard** (TK-01) keep their existing storage keys; new uploads for them follow the prefix rule.
+
 ## Delivery and support
 
 Etsy delivers only the Start Here PDF. Everything else (full kit PDF, test data, videos, audio, updates) lives on the kit page behind an access code, separate from the product code. Order or download problems go to Etsy Messages. A problem in the kit goes to the kit page's Report an issue form, which reaches support@transitiontrails.org and opens a Problem case. The kit never promises one-on-one help.
