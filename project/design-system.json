@@ -5,6 +5,182 @@
       "files": {},
       "name": "notes",
       "order": []
+    },
+    "program-brand-assets": {
+      "name": "program-brand-assets",
+      "tile": "s",
+      "order": [
+        "digital-compass/digital-compass-badge.png",
+        "digital-compass/digital-compass-badge.svg",
+        "digital-compass/digital-compass-symbol.svg",
+        "digital-compass/tt-digital-compass-emoji.png",
+        "explorers-trail/explorers-trail-badge.png",
+        "explorers-trail/explorers-trail-badge.svg",
+        "explorers-trail/explorers-trail-symbol.svg",
+        "explorers-trail/tt-explorers-trail-emoji.png",
+        "foundations-trail/foundations-trail-badge.png",
+        "foundations-trail/foundations-trail-badge.svg",
+        "foundations-trail/foundations-trail-symbol.svg",
+        "foundations-trail/tt-foundations-trail-emoji.png",
+        "guided-trail/guided-trail-badge.png",
+        "guided-trail/guided-trail-badge.svg",
+        "guided-trail/guided-trail-symbol.svg",
+        "guided-trail/tt-guided-trail-emoji.png",
+        "trail-crew/trail-crew-badge.png",
+        "trail-crew/trail-crew-badge.svg",
+        "trail-crew/trail-crew-symbol.svg",
+        "trail-crew/tt-trail-crew-emoji.png",
+        "trail-of-mastery/trail-of-mastery-badge.png",
+        "trail-of-mastery/trail-of-mastery-badge.svg",
+        "trail-of-mastery/trail-of-mastery-symbol.svg",
+        "trail-of-mastery/tt-trail-of-mastery-emoji.png"
+      ],
+      "files": {
+        "digital-compass/digital-compass-badge.png": {
+          "name": "digital-compass/digital-compass-badge.png",
+          "blob": "1b1410d1d2e54a12ef7bceb8a6450e78",
+          "size": 44207,
+          "type": "image/png"
+        },
+        "digital-compass/digital-compass-badge.svg": {
+          "name": "digital-compass/digital-compass-badge.svg",
+          "blob": "89996423816df07025773bdc3650992c",
+          "size": 371,
+          "type": "image/svg+xml"
+        },
+        "digital-compass/digital-compass-symbol.svg": {
+          "name": "digital-compass/digital-compass-symbol.svg",
+          "blob": "33e864d1db8a85c11979bd2006c68dda",
+          "size": 276,
+          "type": "image/svg+xml"
+        },
+        "digital-compass/tt-digital-compass-emoji.png": {
+          "name": "digital-compass/tt-digital-compass-emoji.png",
+          "blob": "c18a8d732036902e960f922fa5db8f74",
+          "size": 4641,
+          "type": "image/png"
+        },
+        "explorers-trail/explorers-trail-badge.png": {
+          "name": "explorers-trail/explorers-trail-badge.png",
+          "blob": "dc7675b849f1e2a6d4ab4478a48165b4",
+          "size": 38980,
+          "type": "image/png"
+        },
+        "explorers-trail/explorers-trail-badge.svg": {
+          "name": "explorers-trail/explorers-trail-badge.svg",
+          "blob": "18d03bcafd0bf50c1838008d840c69cd",
+          "size": 606,
+          "type": "image/svg+xml"
+        },
+        "explorers-trail/explorers-trail-symbol.svg": {
+          "name": "explorers-trail/explorers-trail-symbol.svg",
+          "blob": "6e5324234bdb260c060610801e05d60e",
+          "size": 466,
+          "type": "image/svg+xml"
+        },
+        "explorers-trail/tt-explorers-trail-emoji.png": {
+          "name": "explorers-trail/tt-explorers-trail-emoji.png",
+          "blob": "84f301f787a0cbb095a85384f0a21401",
+          "size": 4145,
+          "type": "image/png"
+        },
+        "foundations-trail/foundations-trail-badge.png": {
+          "name": "foundations-trail/foundations-trail-badge.png",
+          "blob": "6162aa9494d00ebc4e9e4aa2092dee81",
+          "size": 26042,
+          "type": "image/png"
+        },
+        "foundations-trail/foundations-trail-badge.svg": {
+          "name": "foundations-trail/foundations-trail-badge.svg",
+          "blob": "0aa82e57471ef8c3f331a543b77ed21f",
+          "size": 603,
+          "type": "image/svg+xml"
+        },
+        "foundations-trail/foundations-trail-symbol.svg": {
+          "name": "foundations-trail/foundations-trail-symbol.svg",
+          "blob": "a42db189efb500e56a33cb047e1a3761",
+          "size": 472,
+          "type": "image/svg+xml"
+        },
+        "foundations-trail/tt-foundations-trail-emoji.png": {
+          "name": "foundations-trail/tt-foundations-trail-emoji.png",
+          "blob": "ba6d79c678397baf5cbceed497694f3f",
+          "size": 2779,
+          "type": "image/png"
+        },
+        "guided-trail/guided-trail-badge.png": {
+          "name": "guided-trail/guided-trail-badge.png",
+          "blob": "da91f5aad9fbb6373a95a308c2e511a2",
+          "size": 27898,
+          "type": "image/png"
+        },
+        "guided-trail/guided-trail-badge.svg": {
+          "name": "guided-trail/guided-trail-badge.svg",
+          "blob": "172354f2c5efebacd1cffae83c5963bf",
+          "size": 547,
+          "type": "image/svg+xml"
+        },
+        "guided-trail/guided-trail-symbol.svg": {
+          "name": "guided-trail/guided-trail-symbol.svg",
+          "blob": "71d67df287cd519b1d8692fd40859075",
+          "size": 371,
+          "type": "image/svg+xml"
+        },
+        "guided-trail/tt-guided-trail-emoji.png": {
+          "name": "guided-trail/tt-guided-trail-emoji.png",
+          "blob": "e986461df498f5570fd246ff25a13fb1",
+          "size": 2988,
+          "type": "image/png"
+        },
+        "trail-crew/trail-crew-badge.png": {
+          "name": "trail-crew/trail-crew-badge.png",
+          "blob": "c2a9c850d7cc9be0f5d5624d5e010b43",
+          "size": 31376,
+          "type": "image/png"
+        },
+        "trail-crew/trail-crew-badge.svg": {
+          "name": "trail-crew/trail-crew-badge.svg",
+          "blob": "c345aeac588eed86e9ccc8221c283709",
+          "size": 797,
+          "type": "image/svg+xml"
+        },
+        "trail-crew/trail-crew-symbol.svg": {
+          "name": "trail-crew/trail-crew-symbol.svg",
+          "blob": "cd9e6fedd95f0ce504e5f7cebbe1dfc4",
+          "size": 429,
+          "type": "image/svg+xml"
+        },
+        "trail-crew/tt-trail-crew-emoji.png": {
+          "name": "trail-crew/tt-trail-crew-emoji.png",
+          "blob": "dbf7763b133bc1f4999ec48496b6b354",
+          "size": 3433,
+          "type": "image/png"
+        },
+        "trail-of-mastery/trail-of-mastery-badge.png": {
+          "name": "trail-of-mastery/trail-of-mastery-badge.png",
+          "blob": "9bf37180f4c0d5f539d44c261bf29da9",
+          "size": 40927,
+          "type": "image/png"
+        },
+        "trail-of-mastery/trail-of-mastery-badge.svg": {
+          "name": "trail-of-mastery/trail-of-mastery-badge.svg",
+          "blob": "95a5d71f5f0c93738b09b3dd870ae4fb",
+          "size": 517,
+          "type": "image/svg+xml"
+        },
+        "trail-of-mastery/trail-of-mastery-symbol.svg": {
+          "name": "trail-of-mastery/trail-of-mastery-symbol.svg",
+          "blob": "197f4892be8c476178fdf1de6588f05d",
+          "size": 338,
+          "type": "image/svg+xml"
+        },
+        "trail-of-mastery/tt-trail-of-mastery-emoji.png": {
+          "name": "trail-of-mastery/tt-trail-of-mastery-emoji.png",
+          "blob": "5e3ce2c61cb685aead909b8c637b2aa6",
+          "size": 4259,
+          "type": "image/png"
+        }
+      }
     }
   },
   "blobs": {},
@@ -45,7 +221,8 @@
     ]
   },
   "groups": [
-    "notes"
+    "notes",
+    "program-brand-assets"
   ],
   "layout": "files",
   "libraries": [
@@ -61,5 +238,5 @@
   "namespace": "TransitionTrailsDesignSystem_335df4",
   "sections": {},
   "title": "Transition Trails Design System",
-  "lastChange": "2026-12-02: Kit package and file naming standard (slug-prefixed files, one-step package upload)."
+  "lastChange": "2026-12-03: Guided Trail weekly kits now run RESOLVE through every week (stage-to-page map, evidence sections, header tracker). By Angela, via Claude (Cowork)."
 }

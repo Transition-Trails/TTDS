@@ -105,15 +105,28 @@ For anything whose figures change (exam fees, storage limits, pricing), point at
 
 ## Kit numbering
 
-**One sequence, numbered in the order kits ship: 01, 02, 03…** Series membership is an attribute of a kit, not part of its number — a kit can move between series without being renumbered, and a buyer never has to work out what a prefix means.
+**Numbers read like a course catalog: the hundreds digit names the collection.** Ruled by Angela, 2026-12-03, replacing the single 01, 02, 03… sequence, because the catalog is growing past 30 kits (Sales Cloud and Service Cloud kits for certification study).
 
-Product code is `TK-<nn>-<FEATURE>`, plus `-NP` for the nonprofit edition: `TK-01-EAC` and `TK-01-EAC-NP` are the two editions of one kit, not two kits. Both editions share the kit number always.
+| Number | Collection |
+|---|---|
+| `00` | Front door: Kit 00, the portfolio site every other kit adds to |
+| `1xx` | Platform Admin, the foundation and the prerequisite for both consultant exams |
+| `2xx` | Sales Cloud (lines up with exam Sales-Con-201) |
+| `3xx` | Service Cloud (lines up with exam Service-Con-201) |
+| `4xx` | Experience Cloud (reserved) |
+| `5xx` | AI and Agentforce |
 
-Every identifier inside a kit carries the number too — `image-slot` ids (`kit01-shot-step1`, `kit01np-cover-front`), coupon codes, and URLs. When cloning a kit, renumber all of them; a stale id is invisible in print but collides with the kit it was copied from, so two kits would share dropped screenshots.
+Inside a hundred, numbers go in ship order with no gaps; the gaps between hundreds are the design, not missing kits. Pick a kit's hundred before production starts. After the 2026-12-03 one-time change, a kit never changes number once it ships.
 
-**Collections and certifications.** A kit belongs to one named **collection** (the first covers the standard features of a sales or service org; later ones cover areas such as Experience Cloud) and can map to one or more **Salesforce certifications** it prepares the buyer for. Both are attributes on the kit's Product2 record (a Trail Kit Collection picklist and a Certification multi-select), never part of the number. The store groups kits by collection and filters by certification, so a certification path is a filter across collections, not a separate numbering.
+The one-time change: Kits 01–11 became 101–111 (`TK-01-EAC` → `TK-101-EAC`) Kit 12 became 501 (`TK-12-AGENT` → `TK-501-AGENT`), and the AIforce Foundations kits 13–16 became 502–505 in exam-weight order (502 Bring Your CRM Into Any AI Tool, 503 Write AI Skills That Work, 504 Work With Agents in Slack, 505 Your AI Coworker, Set Up Safely); together they are the Agentforce Pass (`TK-PASS-500`). Kit 00 keeps 00. Resources that are not kits keep their own codes (`TK-27-ADM`, the 2027 Admin Trail Planner). Kit 01 is live: it keeps its Etsy listing and kit page and switches title, files and slug at v1.1. Product2 updates: Case 00001345.
 
-Do not skip numbers to imply a bigger catalog. Kit 01 shipping alone is honest; Kit 07 shipping alone tells a buyer six things are missing.
+Product code is `TK-<number>-<FEATURE>`, plus `-NP` for the nonprofit edition: `TK-101-EAC` and `TK-101-EAC-NP` are the two editions of one kit, not two kits. Both editions share the kit number always. Wherever this guideline writes `NN` or `nn` (`tk-NN`, `Trail Kit NN`, `TK-NN-ABBR`), read the kit's full number: `tk-101`, `Trail Kit 101`, `TK-101-EAC`.
+
+Every identifier inside a kit carries the number too — `image-slot` ids (`kit101-shot-step1`, `kit101np-cover-front`; Kit 01's v1.0 pages still use `kit01-`), coupon codes, and URLs. When cloning a kit, renumber all of them; a stale id is invisible in print but collides with the kit it was copied from, so two kits would share dropped screenshots.
+
+**Collections and certifications.** A kit belongs to one named **collection** (the first covers the standard features of a sales or service org; later ones cover areas such as Experience Cloud) and can map to one or more **Salesforce certifications** it prepares the buyer for. The collection matches the kit's hundred; certifications stay a multi-select on the kit's Product2 record, so one kit can support more than one exam (103 Duplicates supports Platform Administrator and the Sales exam's Data Management section). The store groups kits by collection and filters by certification, so a certification path is a filter across collections, not a separate numbering.
+
+Do not skip numbers inside a hundred to imply a bigger catalog. Kit 201 shipping alone is honest; Kit 207 shipping alone tells a buyer six things are missing.
 
 ## Shared inserts
 
@@ -405,7 +418,7 @@ Every kit edition ships as one package that is uploaded to the website in a sing
 | `<slug>_audio-NN.mp3` | Audio companion, track NN | Private, in-page player only |
 | `<slug>_penny-portrait.*` | Kit page portrait | Private |
 
-- **Slugs:** `tk-NN` for the Learner edition, `tk-NN-np` for Nonprofit, and a short code for resources (`tk-27-adm`).
+- **Slugs:** `tk-NN` for the Learner edition, `tk-NN-np` for Nonprofit, using the kit's full number (`tk-101`, `tk-201-np`), and a short code for resources (`tk-27-adm`).
 - **Uploading:** open the kit in /admin/kits, use **Upload kit package**, check the summary (photos, preview video, downloads, audio, portrait, anything skipped) and Save. The site measures sizes and writes the Files, Audio and Photo JSON. The JSON boxes under Advanced are a fallback only.
 - **Versions:** the package name has no version, so links never change; an update re-uploads the same name. The version lives in the kit's Version and Updated date fields and in the Drive master copy.
 - **Drive master copy:** every finished file is saved, as soon as it's approved, in the kit's `Trail Kit NN › Final Kit` folder, which mirrors the package with versioned names (`TK-NN-ABBR[-NP]_<Edition>_v<version>_<Part>.<ext>`, for example `TK-01-EAC_Learner_v1.0_Full-Kit.pdf` and `TK-01-EAC_v1.0_Audio-01_Welcome.mp3`). The layout is always the same:

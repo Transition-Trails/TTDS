@@ -53,6 +53,7 @@ One unified voice: **calm, credible, encouraging.** The persona is a **Strategic
 - **Prohibited terms** (protect identity within the Salesforce ecosystem — TT is independent):
   - "Trailhead" → **Learning Path / Curriculum**
   - "Trailblazer" → **Learner / Navigator**
+    - **Allowed: naming Salesforce's own community.** Referencing the actual Salesforce Trailblazer Community by name or hashtag is fine, for example `#TrailblazerCommunity` on a LinkedIn post or "ask in the Trailblazer Community." The ban is on using "Trailblazer" as our own branding or to describe our learners. (Ruled by Angela, 2026-11-16.)
   - "Ohana" → **Transition Trails Academy/ Community**
   - "Ranger / Expedition" → **Milestone / Stage**
 - **Avoid:** overpromising ("guaranteed job!"), corporate buzzwords, talking down, exaggeration.
@@ -80,6 +81,7 @@ One unified voice: **calm, credible, encouraging.** The persona is a **Strategic
 - Neutrals: Trail Light `#FAFAF7` (main bg), Warm Gray `#E2E4E1` (borders/dividers), Slate `#4A4F4D` (body text), Charcoal `#2A2E2C` (headings/icons).
 - Ramps exist for Green & Amber (100/300/500/700). **Max 1–2 background colors per surface.**
 - **Sun Amber rule:** never more than one amber CTA per screen; never decorative. Never rely on color alone for meaning (pair with icon + text).
+- **Sky Blue rule:** a surface and shape color only: backgrounds, cards, markers, badge fills. Never use it for text on a light ground; it fails 4.5:1 contrast. Text set on Sky Blue is Charcoal. (Ruled by Angela, 2026-12-03.)
 
 **Type.** Poppins (geometric, modern, confident) for headings H1–H4; Open Sans (Roboto fallback; highly readable, neutral) for body & UI; Caveat (handwritten, warm) for accent only — trail names / short pull quotes, **max one per page, never body or UI.** Scale: H1 36–48 / H2 28–36 / H3 22–28 / H4 18–22 / body 16–18 / small 14–16 / label 14–16. Minimum sizes honor accessibility guidance — never shrink below.
 
@@ -191,6 +193,31 @@ The reader here is an executive director, ops lead, or board member who has **no
 
 **Cross-branch rules.** A program module may cite a Trail Kit as optional reference. A Trail Kit invites the reader toward a program on its closing placemat. A Trail Kit never claims to *be* program content; program content never carries a discount code; and partner material never carries a coupon at all.
 
+### Program identities: one family, each its own
+
+Every program shares the TK-01 page grammar: running header, five edge tabs, main column and side rail, Pro tip / Watch out / Remember callouts, Penny's panel, numbered steps with "You should see", note lines and the footer code. Each program then takes three things from its badge (Canva folder "Program badges"): its **signature color**, its **shape** (the badge outline becomes tabs, step markers and frames) and its **motif** (the badge symbol becomes the divider under titles and the progress marker).
+
+| Program | Family | Signature | Shape | Motif | Code |
+| --- | --- | --- | --- | --- | --- |
+| Trail Kits | Trail Kit | Deep Teal + Clay on kit paper | Printed edge tabs | Ruled lines, dot grid | `TK-<n>-<FEATURE>` |
+| Explorer's Trail | Trail Kit | Sky Blue shapes, Charcoal ink, kit paper | Diamond (45°) | Winding dashed trail with waypoints | — |
+| Foundations Trail | Program (`.is-foundations`) | Deep Teal | Soft rounded square | Rising stepping stones | `FT-<n>` |
+| Guided Trail | Program (`.is-guided`) | Trail Green | Shield (pointed tabs) | Signpost arrows | `GT-W<nn>` |
+| Trail of Mastery | Program (`.is-mastery`) | Charcoal | Hexagon (chamfered) | Ridge line with milestone flags | `TM-<n>` |
+| Trail Crew | Internal | Charcoal on Warm Gray | Stitched patch border | Row of pines | — |
+| Digital Compass | Partner (`.partner-trail`) | Deep Teal on the partner sky ground | Circle | Compass bearing ticks | — |
+
+Ruled by Angela, 2026-12-03:
+
+- **Explorer's Trail belongs to the Trail Kit family.** Every Trail Kit is included in the membership, so its material uses kit paper and the kit page grammar with the Explorer's Trail badge. Clay stays on the kits themselves.
+- **Program codes** follow the kit numbering rules: `FT-`, `GT-W` and `TM-` prefixes, numbers never reused once shipped.
+- **Badge colors snap to tokens.** The Explorer's Trail badge black (#111111) becomes Charcoal `#2A2E2C`; the Digital Compass needle (#1E4F5C) becomes Deep Teal `#2F6F7E`. Update the Canva badge files to match.
+- **Sky Blue is shapes only** (see the Sky Blue rule above).
+
+Foundations Trail and Digital Compass both lead with Deep Teal; they are told apart by ground (program document vs partner sky ground), shape (rounded square vs circle) and motif. **Approved by Angela, 2026-12-03:** the colors, tints, shapes and motifs in `guidelines/program-identities.md` are the standard for program material.
+
+Full detail, the reuse map and the whole-program draft: `guidelines/program-identities.md`. Badge, symbol and emoji files for all six programs: `assets/program-brand-assets/`. The Guided Trail weekly kit plan: `guidelines/guided-trail-weekly-kits.md`.
+
 ---
 
 ## Index / Manifest
@@ -211,7 +238,9 @@ The reader here is an executive director, ops lead, or board member who has **no
 - `program-module/ProgramModule.dc.html` — a 3-page official program module (objectives, week-by-week schedule, rubric, mentor sign-off), worked example: Guided Trail Module 3. **Program content is week-by-week / sprint-by-sprint — still in progress; the Trail Kit branch is the finished one.**
 - `partner-brief/PartnerBrief.dc.html` — a 2-page leave-behind asking a nonprofit to **host** a supervised project (partner recruitment, not a Trail Kit), routing to the Digital Compass page.
 
-**`guidelines/`** — foundation specimen cards (Design System tab): color, type, spacing, brand voice.
+**`guidelines/`** — foundation specimen cards (Design System tab): color, type, spacing, brand voice. Also `program-identities.md` (the seven program looks) and `guided-trail-weekly-kits.md` (the Guided Trail capstone delivered as 13 weekly kits).
+
+**`assets/program-brand-assets/`** — badge SVG and PNG, symbol SVG and Slack emoji for Foundations Trail, Guided Trail, Trail of Mastery, Explorer's Trail, Trail Crew and Digital Compass, with a README. Trail Kits has no mark yet.
 
 **`replit/`** — drop-in starter that gives a Replit app this design system and keeps it there.
 
@@ -296,7 +325,7 @@ See `guidelines/token-divergence.md` — the design system, Trail OS, and the pu
 - `website/` → marketing site recreation (Homepage, Programs, Get Involved).
 - `portal/` → Trail OS, the Experience Cloud learner platform (Dashboard, Program Detail, Slack + dev org access).
 
-**`assets/`** — [program badges, symbols, and Slack emoji](assets/program-brand-assets/README.md).
+**`assets/`** — see Caveats; no brand binaries were provided.
 
 ### Intentional additions
 
