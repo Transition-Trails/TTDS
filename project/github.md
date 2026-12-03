@@ -14,25 +14,47 @@ Related repos in the `Transition-Trails` org:
 | `Penny-POC` | Penny proof of concept (private). Being retired into Trail OS in Phase 2. |
 | `TT_Salesforce_Devops` | Salesforce DevOps pipeline. |
 
-## Not yet pushed
+## Repo layout
 
-**The TTDS repo still contains only a README.** Everything below lives in this
-project and has never been committed. Until `replit/` is pushed to
-`Transition-Trails/TTDS` on `main`, `npm run tt:sync` fails in every app and
-the Claude Design System Import returns empty.
+As of 2026-11-27 the repo mirrors this project's `project/` tree on `main` (last
+merge before this sync: PR #2, program brand assets). The earlier note that the
+repo held only a README is out of date.
 
-To push, copy these to the repo at the same paths:
+**Check:** the files above sit at `project/replit/…` in the repo, but
+`tt-sync.mjs` reads `replit/tt-tokens.css` from the repo root. Until the script
+or the path changes, `npm run tt:sync` may not find the token file.
 
-```
-replit/tt-tokens.css        replit/README.md        replit/replit.md
-replit/tt-check.mjs.txt     replit/tt-sync.mjs.txt
-```
+## Pending sync (not yet pushed)
 
-(The two `.txt` suffixes exist only so this project's compiler skips them; drop
-the suffix when installing into an app, but the repo copy can keep it — the sync
-script fetches `tt-tokens.css` only.)
+date: 2026-12-03 · changes made in the design system only; Angela will sync to GitHub later.
+
+- **Program identities.** New README section and `guidelines/program-identities.md`: shared page grammar from TK-01; each program's signature color, shape, motif, Penny posture, close and code; reuse map; whole-program draft and open questions.
+- **Decisions ruled 2026-12-03:** Explorer's Trail joins the Trail Kit family; program codes `FT-`, `GT-W`, `TM-`; badge colors snap to tokens; Sky Blue is shapes only (README Sky Blue rule and `tt-sky-blue` usage in `tokens.json`).
+- **Program badges.** `assets/program-brand-assets/` brought into this project from the repo (PR #2), with Explorer's Trail (`#111111` to `#2A2E2C`) and Digital Compass (`#1E4F5C` to `#2F6F7E`) re-exported in every file, and the set README updated. **The repo still holds the old colors for those two sets.**
+- **Program looks approved** (2026-12-03): colors, tints, shapes and motifs are the standard.
+- **Whole program updated:** Guided Trail and Trail of Mastery do real work on Trail OS; Trail of Mastery also serves Digital Compass clients; Foundations Trail has Platform and Agentforce Foundations editions.
+- **Program Stage Colors card** (`guidelines/program-stages.html`) now shows all six program badges with color, shape and motif.
+- **Guided Trail weekly kits.** `guidelines/guided-trail-weekly-kits.md`: the 13-week plan, the 16-page weekly kit across five tabs, production steps and open decisions.
+- **RESOLVE in every weekly kit.** `guidelines/guided-trail-weekly-kits.md` now maps the seven RESOLVE stages to their evidence sections and kit pages, with a header tracker on every page.
+- **Not yet in code:** `tokens/program.css` has no stage classes for Explorer's Trail, Trail Crew or Digital Compass.
 
 ## Last sync
+
+date: 2026-11-27
+branch: trail-kit-v2 (pull request into main)
+
+- **Trail Kit v2 standard.** Production guideline rewritten for Kit 01 v2:
+  per-kit production record, click-through verification, no printed codes
+  (Etsy coupons), Explorer's Trail close, Mailinator test data for email kits,
+  updated required pages, listing and Penny image standards, delivery and
+  support.
+- **Kit 01 v2 template.** 21 `TK01-*` pages added to `templates/trail-kit/`
+  with a README; `TrailKit.dc.html` marked retired. `kit-record.json` updated to
+  v2; new `data/trail-kit-01-test-contacts.csv` and data README.
+- **Component notes.** KitCode, CoachNote and the Trail Kit prompt now name
+  Penny as the coach voice and say Etsy editions print no code.
+
+## Earlier sync
 
 date: 2026-08-12T00:58:00Z
 tree: f2c0fccd4c11 (Transition-Trails-Map) — read-only; no commits made
