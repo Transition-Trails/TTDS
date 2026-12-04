@@ -242,6 +242,8 @@ Full detail, the reuse map and the whole-program draft: `guidelines/program-iden
 
 **`assets/program-brand-assets/`** — badge SVG and PNG, symbol SVG and Slack emoji for Foundations Trail, Guided Trail, Trail of Mastery, Explorer's Trail, Trail Crew and Digital Compass, with a README. Trail Kits has no mark yet.
 
+For LinkedIn posts, Substack article covers, and visual handoff, see [Marketing assets](guidelines/marketing-assets.md).
+
 **`replit/`** — drop-in starter that gives a Replit app this design system and keeps it there.
 
 | File | Role |
