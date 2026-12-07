@@ -34,7 +34,9 @@ same file. There is no Tailwind config to extend — v4 removed `presets`.
 
 Calm, credible, encouraging. **The learner is the hero** — "you" to the learner,
 "we" as the organization. No hype, no buzzwords, no talking down.
-Never use "Trailhead", "Trailblazer", or "Ohana".
+Never use "Trailhead", "Trailblazer", or "Ohana" in program or product offerings
+or as our own branding. Naming Salesforce's Trailhead learning site or the
+Trailblazer Community is fine.
 
 ## Naming — get these exactly right
 

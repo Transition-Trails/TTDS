@@ -1,7 +1,7 @@
 /* Transition Trails — App surface tokens (Trail OS and future product apps)
    The brand palette above is for the website, the learner portal and print.
    Product UI is dense working software, so it gets its own surfaces, a dark
-   theme and a compact scale. Brand colors are unchanged: green, teal, amber
+   theme and tighter corners. Brand colors are unchanged: green, teal, amber
    and critical keep their roles; only the grounds and sizes differ.
 
    Light is the default. Dark applies under .dark (Trail OS toggles this class
@@ -47,11 +47,11 @@
   --tt-app-shadow:    0 1px 2px rgba(31, 36, 34, .06);
   --tt-app-focus:     0 0 0 3px rgba(47, 107, 63, .2);
 
-  --tt-app-title:   19px;   /* page title, Poppins 600 */
-  --tt-app-section: 14px;   /* panel heading, Poppins 600 */
-  --tt-app-body:    13px;   /* cells, menus, fields */
-  --tt-app-small:   12px;   /* secondary lines; never smaller */
-  --tt-app-label:   11.5px; /* uppercase column headers and menu group labels only */
+  --tt-app-title:   22px;   /* page title, Poppins 600 */
+  --tt-app-section: 18px;   /* panel heading, Poppins 600 */
+  --tt-app-body:    16px;   /* cells, menus, fields: the brand's 16px floor */
+  --tt-app-small:   14px;   /* secondary lines; never smaller */
+  --tt-app-label:   14px;   /* column headers and menu group labels, 600 */
 }
 
 .dark,

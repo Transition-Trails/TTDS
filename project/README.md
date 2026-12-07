@@ -44,7 +44,7 @@ One unified voice: **calm, credible, encouraging.** The persona is a **Strategic
 - **Casing:** Sentence case for body and UI. Title Case for proper program/trail names. No ALL-CAPS shouting.
 - **Founder voice is separate from org voice.** Org voice covers everything the organization publishes. A founder voice applies only where a named person signs it — LinkedIn, Substack, talks, bylined narratives — and then "I" and specificity are the point. Profiles are in the **Voice** card group; the reasoning and Angela's source discrepancy are in `guidelines/founder-voices.md`. **Never invent a founder's voice** — Kim Barnes and Hugh Richardson are deliberately unwritten placeholders carrying intake questions.
 - **No live numbers in the design system.** Never hardcode a price, tier amount, cohort date, seat count, or coupon code into a template, component, or guideline. Those live in the record — the Trail OS Product2 record and the public site — and a design artifact that carries them goes stale silently, then gets printed. Name the tier, describe the shape ("a clear per-kit saving"), and point at the record. Fictional teaching data in kit CSVs is exempt; it is synthetic by design.
-- **Two heading faces, split by surface — not by whim.** `--tt-font-display` (**Fraunces**) is for **H1 and H2 on marketing surfaces only**: the public website, landing pages, brochures. `--tt-font-heading` (**Poppins**) is everything else — H3 down, buttons, labels, and *all* headings inside product UI (Trail OS) and print artifacts (Trail Kits, program modules, inserts). Fraunces has a spine Poppins does not at 40px and up; below that they are near identical, so the serif earns nothing and does not appear. The marketing/product seam is deliberate: the brochure has an editorial voice, the application does not. (Ruled 2026-09-22, matching what the public site already ships. This reverses the 2026-08-06 "Poppins everywhere" ruling, which production never followed.)
+- **Two heading faces, split by surface — not by whim.** `--tt-font-display` (**Fraunces**) is for **H1 and H2 on marketing surfaces only**: the public website, landing pages, brochures. `--tt-font-heading` (**Poppins**) is everything else — H3 down, buttons, labels, and *all* headings inside product UI (Trail OS) and print artifacts (Trail Kits, program modules, inserts). Fraunces has a spine Poppins does not at 40px and up; below that they are near identical, so the serif earns nothing and does not appear. The marketing/product seam is deliberate: the brochure has an editorial voice, the application does not.
 - **Spelling: US English in every artifact — non-negotiable.** Kits, slides, screens, email, component copy, code comments, file names. (organization, authorized, license, behavior, practice, analyze, program, enroll, catalog.) The audience is US nonprofits and US learners; mixed conventions in one sentence read as careless on something people pay for. See `guidelines/us-spelling.html` for the full never→always list.
   - **"license" is both the noun and the verb** in US English — never "licence". This one has regressed twice; check it explicitly on any page about permitted use.
   - Sweep every new template against this list before shipping: *licence, authorised, summarised, organisation, behaviour, recognise, prioritise, analyse, favour, practise, centre, colour.*
@@ -52,6 +52,7 @@ One unified voice: **calm, credible, encouraging.** The persona is a **Strategic
 - **Trail-inspired lexicon** (use naturally, never forced): *pathway, milestone, horizon, guide, navigator, compass.*
 - **Prohibited terms** (protect identity within the Salesforce ecosystem — TT is independent):
   - "Trailhead" → **Learning Path / Curriculum**
+    - **Allowed: naming Salesforce's training site.** The ban covers our own Program and Product offerings (program names, curriculum, Trail Kits and their marketing). Pointing someone to Trailhead, Salesforce's learning site, is fine anywhere else, for example a study resource in Trail OS or a Knowledge article that links a Trailhead module. (Ruled by Angela, 2026-12-07.)
   - "Trailblazer" → **Learner / Navigator**
     - **Allowed: naming Salesforce's own community.** Referencing the actual Salesforce Trailblazer Community by name or hashtag is fine, for example `#TrailblazerCommunity` on a LinkedIn post or "ask in the Trailblazer Community." The ban is on using "Trailblazer" as our own branding or to describe our learners. (Ruled by Angela, 2026-11-16.)
   - "Ohana" → **Transition Trails Academy/ Community**
@@ -102,15 +103,15 @@ One unified voice: **calm, credible, encouraging.** The persona is a **Strategic
 **Transparency & blur.** Used sparingly — the amber shadow and focus ring use low-opacity brand color; otherwise surfaces are solid. No heavy glass/blur motifs.
 
 
-### Product UI: Trail OS app surfaces (added 2026-12-07)
+### Product UI: Trail OS app surfaces
 
-Trail OS is dense working software that staff and volunteers keep open all day, often beside Salesforce or Slack. The foundations above were written for the website, the learner portal and print, so product UI takes its own layer: `tokens/app.css`, the `tt-app-*` tokens in `tokens.json`, and `color-app-*` utilities in `replit/tt-tokens.css`. The four brand colors keep their roles; the grounds, sizes and corners change. (Decided by Angela, 2026-12-07, from the Ridgeline redesign of Trail OS.)
+Trail OS is dense working software that staff and volunteers keep open all day, often beside Salesforce or Slack. The foundations above were written for the website, the learner portal and print, so product UI takes its own layer: `tokens/app.css`, the `tt-app-*` tokens in `tokens.json`, and `color-app-*` utilities in `replit/tt-tokens.css`. The four brand colors keep their roles; the grounds and corners change.
 
 - **Grounds.** Page `tt-app-bg` `#F2F4F3`, a cool neutral: Trail OS is never cream. Panels `tt-app-panel` (white), header rows and inputs `tt-app-sunk`, row hover `tt-app-hover`. Trail Light stays the background for the website, portal and print.
 - **Dark theme.** Every `tt-app-*` token has a dark value, applied under `.dark` or `[data-theme="dark"]`. Brand-named tokens (`tt-trail-green` and the rest) do not change between themes, so app screens use the `tt-app-*` names, never the brand names, for anything that sits on a ground.
 - **Text.** Headings `tt-app-heading`, body `tt-app-text`, secondary `tt-app-text-muted` (`#5D6461`, darker than Slate Mid so it clears 4.5:1 on the grey grounds). Status words take the tinted pill pairs: primary, teal, amber, critical text on their own tint.
 - **Controls.** Panel borders use `tt-app-line`; input, select and checkbox outlines use `tt-app-control-border`, which clears 3:1.
-- **Size.** Product UI is compact: title 19px, section 14px, body 13px, small 12px, and 11.5px for uppercase column and menu labels only. This is a deliberate exception to the 16px body minimum above, which still applies to the portal, website and print. Nothing in Trail OS goes below 12px except those labels.
+- **Size.** Same 16px floor as every surface: title 22px, section 18px, body 16px, small 14px, column and menu labels 14px at 600. Density comes from tighter spacing and corners, not smaller type.
 - **Shape.** Corners 6 / 8 / 10px (`tt-app-radius-*`). Panels are flat with a hairline shadow (`tt-app-shadow`); rows and panels do not lift on hover. The card lift above is for marketing and portal cards.
 - **Rail.** The spaces rail is `tt-app-rail` (dark Deep Teal), icons `tt-app-rail-text`, the current space `tt-app-rail-active` with a white icon.
 - **Amber.** The one-Next-Step rule still holds. Amber in Trail OS is otherwise status only: `tt-app-amber-text` on `tt-app-amber-tint`.
@@ -260,7 +261,7 @@ Full detail, the reuse map and the whole-program draft: `guidelines/program-iden
 
 | File | Role |
 | --- | --- |
-| `tt-tokens.css` | All 66 tokens as custom properties **plus a generated Tailwind v4 `@theme inline` block**. Both TT apps run v4, which removed `presets` — so there is no config step. **Generated** — never hand-edit. |
+| `tt-tokens.css` | Every token as a custom property, app surfaces included, **plus a generated Tailwind v4 `@theme inline` block**. Both TT apps run v4, which removed `presets` — so there is no config step. **Generated** — never hand-edit. |
 
 | `replit.md` | Agent context — rules, voice, naming, Penny guardrails, repos. What stops a *new* app drifting. |
 | `tt-check.mjs.txt` | Build guard: raw hex, raw rgb, raw font stacks, British spelling, emoji, prohibited terms. |
@@ -268,9 +269,7 @@ Full detail, the reuse map and the whole-program draft: `guidelines/program-iden
 
 Two files are parked as `.txt` so this project's compiler does not bundle Node code into the browser bundle; drop the suffix on install.
 
-See `guidelines/token-divergence.md` — the design system, Trail OS, and the public site currently run three token conventions with three divergent values, and two tokens the apps need (a display font, a canonical danger red) are undefined here.
-
-**Repo:** `Transition-Trails/TTDS`. Apps pull tokens with `npm run tt:sync`, which reads `replit/tt-tokens.css` from `main`. See `github.md`.
+**Repo:** `Transition-Trails/TTDS`. Apps pull tokens with `npm run tt:sync`, which reads `project/replit/tt-tokens.css` from `main`. See `github.md`.
 
 **`components/`** — reusable primitives (each dir has `<Name>.jsx` + `.d.ts` + a prompt file + a card).
 
@@ -353,13 +352,13 @@ See `guidelines/token-divergence.md` — the design system, Trail OS, and the pu
 
 **Trail OS** is Transition Trails' proprietary operating platform — Salesforce-native, hosted on Replit — serving learners, coaches, internal staff, and the **Trail Crew** (volunteers). It is simultaneously an internal operating system, a teaching laboratory, a client services platform, and coaching infrastructure. *TT runs on Trail OS; the founders are learners too.*
 
-**Surfaces** (current as of the Trail Crew handbook, Oct 2026): **Program Map**, the staff app where the organization is run · **Homebase**, the people surfaces for learner, coach, volunteer, team and DevOps, each on audience-specific routes · an **Expo native mobile app** and a **browser extension**, both built but gated on release validation · the **Slack @penny bot**. Design for the surface you are in — a volunteer Homebase is not a learner Homebase with fields removed.
+**Surfaces:** **Trail OS**, the staff and volunteer app, moving to one shell where each person's permissions decide what shows (the Ridgeline redesign; Program Map and Homebase are the two halves it replaces) · the **Transition Trails Academy**, a Salesforce Experience Cloud site for learners, coaches and Explorer's Trail members · an **Expo native mobile app** and a **browser extension**, both built but gated on release validation · the **Slack @penny bot**. Design for the surface and the permissions you are in.
 
 **Penny is the intelligence layer for the whole platform** — not a feature inside it. Every surface goes through **one server entry point**, and that single door is what keeps her voice, permissions and policy identical everywhere. **Model routing is by audience:** internal staff traffic goes to **Claude**; learner, coach, client and public traffic goes to **Gemini**. If a provider is down the request **fails visibly** — it never quietly switches. Brand promise: *"A penny for your thoughts."*
 
 **Say the status honestly.** Four words, used precisely, everywhere: **Implemented** (code, authorization, persistence and workflow all work) · **Pilot or gated** (exists, but limited by scope, release or validation) · **Configuration-dependent** (needs credentials, scopes, metadata or a healthy connector) · **Planned** (contract or policy not complete). Never call something live because the code exists — and that applies to design artifacts too. A mock that implies something ships is the same lie as a status that does.
 
-**The change chain.** All demand enters as a **Case**, becomes a **Change Request** if it warrants a platform change, is broken into **TT Stories**, committed to a **Sprint**, and deployed in a **Release**. Over it sit **Epic** (why), **Feature** (what), **Story** (what changes this sprint). Work only moves forward; going back is an explicit return to the previous state, never an edit in place.
+**The change chain.** All demand enters as a **Case**. A Case relates directly to the **TT Stories** that deliver it; a **Feature** groups related Cases and their Stories under one outcome, and an **Epic** says why. Stories are committed to a **Sprint** and deployed in a **Release**. Work only moves forward; going back is an explicit return to the previous state, never an edit in place.
 
 ### Designing anything Penny touches
 

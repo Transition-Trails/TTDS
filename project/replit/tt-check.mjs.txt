@@ -21,7 +21,9 @@ const RULES = [
   { re: /#[0-9a-fA-F]{3,8}\b/g, msg: 'raw hex color — use a token or Tailwind class' },
   { re: /\brgba?\(\s*\d+\s*,\s*\d+\s*,\s*\d+/g, msg: 'raw rgb color — use a token' },
   { re: /font-family\s*:(?!\s*var\()/g, msg: 'raw font stack — use font-heading / font-body' },
-  { re: /\b(Trailhead|Trailblazer|Ohana)\b/g, msg: 'prohibited ecosystem term' },
+  // Trailhead and Trailblazer are allowed when they name Salesforce's own site or
+  // community, which a pattern cannot tell apart; review those by hand.
+  { re: /\bOhana\b/g, msg: 'prohibited ecosystem term' },
   { re: /\b(licence|authoris|organis|behaviour|practis(?:e|ing)|analyse|favour|colour|programme|catalogue|recognis|prioritis|summaris)/gi, msg: 'British spelling — US English only' },
   { re: /[\u{1F300}-\u{1FAFF}\u{FE0F}\u{2B50}\u{2764}]/gu, msg: 'emoji — not used in this brand' },
 ];
