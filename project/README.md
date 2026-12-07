@@ -358,7 +358,7 @@ Two files are parked as `.txt` so this project's compiler does not bundle Node c
 
 **Say the status honestly.** Four words, used precisely, everywhere: **Implemented** (code, authorization, persistence and workflow all work) · **Pilot or gated** (exists, but limited by scope, release or validation) · **Configuration-dependent** (needs credentials, scopes, metadata or a healthy connector) · **Planned** (contract or policy not complete). Never call something live because the code exists — and that applies to design artifacts too. A mock that implies something ships is the same lie as a status that does.
 
-**The change chain.** All demand enters as a **Case**. A Case relates directly to the **TT Stories** that deliver it; a **Feature** groups related Cases and their Stories under one outcome, and an **Epic** says why. Stories are committed to a **Sprint** and deployed in a **Release**. Work only moves forward; going back is an explicit return to the previous state, never an edit in place.
+**The change chain.** All demand enters as a **Case**, becomes a **Change Request** if it warrants a platform change, and the Change Request breaks straight into **TT Stories**. Stories are committed to a **Sprint** and deployed in a **Release**. There are no Features or Epics. Work only moves forward; going back is an explicit return to the previous state, never an edit in place.
 
 ### Designing anything Penny touches
 

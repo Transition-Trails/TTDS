@@ -17,7 +17,7 @@ Related repos in the `Transition-Trails` org:
 ## Pending sync
 
 - **Trail OS app surfaces and dark theme** (PR #4): `tokens/app.css`, `tt-app-*` tokens with light and dark values, app type at a 16px body, app radii and shadow, `color-app-*` and related utilities in `replit/tt-tokens.css`, README section "Product UI: Trail OS app surfaces".
-- **Clean-up, 2026-12-07:** Trailhead exception for Salesforce's training site; Change Request removed from the change chain; Trail OS surfaces brought up to date; outdated token reconciliation notes moved to `archived/guidelines/`; starter `tt-sync` reads `project/replit/tt-tokens.css`; starter `tt-check` no longer flags Trailhead or Trailblazer.
+- **Clean-up, 2026-12-07:** Trailhead exception for Salesforce's training site; change chain is now Case, Change Request, Stories, Sprint, Release (Features and Epics removed); Trail OS surfaces brought up to date; outdated token reconciliation notes moved to `archived/guidelines/`; starter `tt-sync` reads `project/replit/tt-tokens.css`; starter `tt-check` no longer flags Trailhead or Trailblazer.
 
 ## Open
 
