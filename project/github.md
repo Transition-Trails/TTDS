@@ -28,6 +28,7 @@ or the path changes, `npm run tt:sync` may not find the token file.
 
 date: 2026-12-03 · changes made in the design system only; Angela will sync to GitHub later.
 
+- **Trail OS app surfaces and dark theme** (2026-12-07). New `tokens/app.css`; `tt-app-*` color tokens with light and dark values, app type styles, radii and shadow in `tokens.json`; `color-app-*`, `radius-app-*`, `shadow-app` and `text-app-*` utilities appended to `replit/tt-tokens.css`; README section "Product UI: Trail OS app surfaces". Decided by Angela: Trail OS uses the Ridgeline cool neutral, and the app dark theme lives in the design system.
 - **Program identities.** New README section and `guidelines/program-identities.md`: shared page grammar from TK-01; each program's signature color, shape, motif, Penny posture, close and code; reuse map; whole-program draft and open questions.
 - **Decisions ruled 2026-12-03:** Explorer's Trail joins the Trail Kit family; program codes `FT-`, `GT-W`, `TM-`; badge colors snap to tokens; Sky Blue is shapes only (README Sky Blue rule and `tt-sky-blue` usage in `tokens.json`).
 - **Program badges.** `assets/program-brand-assets/` brought into this project from the repo (PR #2), with Explorer's Trail (`#111111` to `#2A2E2C`) and Digital Compass (`#1E4F5C` to `#2F6F7E`) re-exported in every file, and the set README updated. **The repo still holds the old colors for those two sets.**

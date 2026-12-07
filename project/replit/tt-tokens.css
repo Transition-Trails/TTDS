@@ -1,9 +1,10 @@
 /* Transition Trails — design tokens for Replit apps
    GENERATED 2026-08-06 by concatenating the live token sources from the
-   Transition Trails Design System. Do not hand-edit: change the design system
+   Transition Trails Design System; tokens/app.css section and its @theme
+   mappings added 2026-12-07. Do not hand-edit: change the design system
    and regenerate, or the two will drift.
 
-   Sources: tokens/fonts.css · tokens/colors.css · tokens/typography.css · tokens/spacing.css · tokens/elevation.css · tokens/semantic.css
+   Sources: tokens/fonts.css · tokens/colors.css · tokens/typography.css · tokens/spacing.css · tokens/elevation.css · tokens/semantic.css · tokens/app.css
    Print-branch scopes (trail-kit, program, partner) are excluded — they are for
    PDF artifacts, not apps.
 
@@ -161,6 +162,96 @@
   --tt-danger-border: var(--tt-critical-300);
 }
 
+/* ---- tokens/app.css ---- */
+/* Transition Trails — App surface tokens (Trail OS and future product apps)
+   The brand palette above is for the website, the learner portal and print.
+   Product UI is dense working software, so it gets its own surfaces, a dark
+   theme and a compact scale. Brand colors are unchanged: green, teal, amber
+   and critical keep their roles; only the grounds and sizes differ.
+
+   Light is the default. Dark applies under .dark (Trail OS toggles this class
+   on <html>) or [data-theme="dark"]. Every text pair here clears 4.5:1 and the
+   control border clears 3:1 in both themes. */
+:root {
+  /* Surfaces */
+  --tt-app-bg:             #F2F4F3;  /* page canvas: cool neutral, never cream */
+  --tt-app-panel:          #FFFFFF;  /* panels, tables, cards, context menu */
+  --tt-app-sunk:           #EBEEEC;  /* table header rows, search, insets */
+  --tt-app-hover:          #F5F7F6;  /* row and menu hover */
+  --tt-app-line:           #E2E4E1;  /* dividers, panel borders (decorative) */
+  --tt-app-control-border: #767E7A;  /* input, select, checkbox outlines — 3:1 */
+
+  /* Text */
+  --tt-app-heading:        #2A2E2C;
+  --tt-app-text:           #4A4F4D;
+  --tt-app-text-muted:     #5D6461;  /* 4.5:1 on bg, panel, sunk and tints */
+
+  /* Actions and status */
+  --tt-app-primary:        #2F6B3F;
+  --tt-app-primary-hover:  #245531;
+  --tt-app-primary-text:   #2F6B3F;
+  --tt-app-primary-tint:   #E6F0EA;
+  --tt-app-teal-text:      #2F6F7E;
+  --tt-app-teal-tint:      #E3EFF2;
+  --tt-app-amber-text:     #8A5A00;
+  --tt-app-amber-tint:     #FFF3E0;
+  --tt-app-amber-dot:      #B37400;
+  --tt-app-critical:       #A93F2F;
+  --tt-app-critical-tint:  #FBEAE6;
+  --tt-app-on-primary:     #FFFFFF;
+
+  /* Spaces rail */
+  --tt-app-rail:           #1E4B55;
+  --tt-app-rail-text:      #CFE3E8;
+  --tt-app-rail-active:    #2F6F7E;
+
+  /* Shape and size — dense product UI */
+  --tt-app-radius-sm: 6px;
+  --tt-app-radius-md: 8px;
+  --tt-app-radius-lg: 10px;
+  --tt-app-shadow:    0 1px 2px rgba(31, 36, 34, .06);
+  --tt-app-focus:     0 0 0 3px rgba(47, 107, 63, .2);
+
+  --tt-app-title:   19px;   /* page title, Poppins 600 */
+  --tt-app-section: 14px;   /* panel heading, Poppins 600 */
+  --tt-app-body:    13px;   /* cells, menus, fields */
+  --tt-app-small:   12px;   /* secondary lines; never smaller */
+  --tt-app-label:   11.5px; /* uppercase column headers and menu group labels only */
+}
+
+.dark,
+[data-theme="dark"] {
+  --tt-app-bg:             #101312;
+  --tt-app-panel:          #171B19;
+  --tt-app-sunk:           #0C0F0E;
+  --tt-app-hover:          #1D2220;
+  --tt-app-line:           #29302C;
+  --tt-app-control-border: #6B726F;
+
+  --tt-app-heading:        #EEF1EF;
+  --tt-app-text:           #C7CDCA;
+  --tt-app-text-muted:     #959D99;
+
+  --tt-app-primary:        #3B8150;
+  --tt-app-primary-hover:  #347548;
+  --tt-app-primary-text:   #7DC594;
+  --tt-app-primary-tint:   #18291E;
+  --tt-app-teal-text:      #7DBFCD;
+  --tt-app-teal-tint:      #152529;
+  --tt-app-amber-text:     #F2B54A;
+  --tt-app-amber-tint:     #2B2212;
+  --tt-app-amber-dot:      #F2B54A;
+  --tt-app-critical:       #E5826F;
+  --tt-app-critical-tint:  #2C1916;
+
+  --tt-app-rail:           #0B0E0D;
+  --tt-app-rail-text:      #A9B7B3;
+  --tt-app-rail-active:    #1B2E33;
+
+  --tt-app-shadow:    0 1px 2px rgba(0, 0, 0, .4);
+  --tt-app-focus:     0 0 0 3px rgba(125, 197, 148, .25);
+}
+
 /* ---- Tailwind v4 theme mapping ----
    Both Transition Trails apps run Tailwind v4 via @tailwindcss/vite, which
    removed the `presets` option — there is no config file to extend. Importing
@@ -281,4 +372,39 @@
   --shadow-sm:                      var(--tt-shadow-soft);
   --shadow-md:                      var(--tt-shadow-card);
   --shadow-lg:                      var(--tt-shadow-hover);
+
+  /* ── App surfaces (Trail OS) — flip with .dark / [data-theme="dark"] ── */
+  --color-app-bg:                   var(--tt-app-bg);
+  --color-app-panel:                var(--tt-app-panel);
+  --color-app-sunk:                 var(--tt-app-sunk);
+  --color-app-hover:                var(--tt-app-hover);
+  --color-app-line:                 var(--tt-app-line);
+  --color-app-control-border:       var(--tt-app-control-border);
+  --color-app-heading:              var(--tt-app-heading);
+  --color-app-text:                 var(--tt-app-text);
+  --color-app-text-muted:           var(--tt-app-text-muted);
+  --color-app-primary:              var(--tt-app-primary);
+  --color-app-primary-hover:        var(--tt-app-primary-hover);
+  --color-app-primary-text:         var(--tt-app-primary-text);
+  --color-app-primary-tint:         var(--tt-app-primary-tint);
+  --color-app-teal-text:            var(--tt-app-teal-text);
+  --color-app-teal-tint:            var(--tt-app-teal-tint);
+  --color-app-amber-text:           var(--tt-app-amber-text);
+  --color-app-amber-tint:           var(--tt-app-amber-tint);
+  --color-app-amber-dot:            var(--tt-app-amber-dot);
+  --color-app-critical:             var(--tt-app-critical);
+  --color-app-critical-tint:        var(--tt-app-critical-tint);
+  --color-app-on-primary:           var(--tt-app-on-primary);
+  --color-app-rail:                 var(--tt-app-rail);
+  --color-app-rail-text:            var(--tt-app-rail-text);
+  --color-app-rail-active:          var(--tt-app-rail-active);
+  --radius-app-sm:                  var(--tt-app-radius-sm);
+  --radius-app-md:                  var(--tt-app-radius-md);
+  --radius-app-lg:                  var(--tt-app-radius-lg);
+  --shadow-app:                     var(--tt-app-shadow);
+  --text-app-title:                 var(--tt-app-title);
+  --text-app-section:               var(--tt-app-section);
+  --text-app-body:                  var(--tt-app-body);
+  --text-app-small:                 var(--tt-app-small);
+  --text-app-label:                 var(--tt-app-label);
 }

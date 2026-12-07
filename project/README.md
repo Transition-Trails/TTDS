@@ -101,6 +101,20 @@ One unified voice: **calm, credible, encouraging.** The persona is a **Strategic
 
 **Transparency & blur.** Used sparingly — the amber shadow and focus ring use low-opacity brand color; otherwise surfaces are solid. No heavy glass/blur motifs.
 
+
+### Product UI: Trail OS app surfaces (added 2026-12-07)
+
+Trail OS is dense working software that staff and volunteers keep open all day, often beside Salesforce or Slack. The foundations above were written for the website, the learner portal and print, so product UI takes its own layer: `tokens/app.css`, the `tt-app-*` tokens in `tokens.json`, and `color-app-*` utilities in `replit/tt-tokens.css`. The four brand colors keep their roles; the grounds, sizes and corners change. (Decided by Angela, 2026-12-07, from the Ridgeline redesign of Trail OS.)
+
+- **Grounds.** Page `tt-app-bg` `#F2F4F3`, a cool neutral: Trail OS is never cream. Panels `tt-app-panel` (white), header rows and inputs `tt-app-sunk`, row hover `tt-app-hover`. Trail Light stays the background for the website, portal and print.
+- **Dark theme.** Every `tt-app-*` token has a dark value, applied under `.dark` or `[data-theme="dark"]`. Brand-named tokens (`tt-trail-green` and the rest) do not change between themes, so app screens use the `tt-app-*` names, never the brand names, for anything that sits on a ground.
+- **Text.** Headings `tt-app-heading`, body `tt-app-text`, secondary `tt-app-text-muted` (`#5D6461`, darker than Slate Mid so it clears 4.5:1 on the grey grounds). Status words take the tinted pill pairs: primary, teal, amber, critical text on their own tint.
+- **Controls.** Panel borders use `tt-app-line`; input, select and checkbox outlines use `tt-app-control-border`, which clears 3:1.
+- **Size.** Product UI is compact: title 19px, section 14px, body 13px, small 12px, and 11.5px for uppercase column and menu labels only. This is a deliberate exception to the 16px body minimum above, which still applies to the portal, website and print. Nothing in Trail OS goes below 12px except those labels.
+- **Shape.** Corners 6 / 8 / 10px (`tt-app-radius-*`). Panels are flat with a hairline shadow (`tt-app-shadow`); rows and panels do not lift on hover. The card lift above is for marketing and portal cards.
+- **Rail.** The spaces rail is `tt-app-rail` (dark Deep Teal), icons `tt-app-rail-text`, the current space `tt-app-rail-active` with a white icon.
+- **Amber.** The one-Next-Step rule still holds. Amber in Trail OS is otherwise status only: `tt-app-amber-text` on `tt-app-amber-tint`.
+
 ---
 
 ## Iconography
