@@ -109,7 +109,7 @@ Build these; they cover what our surfaces actually use.
 3. **Warm Gray is a border token.** Using it as text gives ~1.3:1 contrast. Body text is Slate (8.3:1 on white).
 4. **No emoji** in product or marketing copy. Icons are Lucide, stroke ~1.75–2px, rounded caps.
 5. **US English spelling** — organization, authorized, license, behavior, practice, analyze.
-6. **Voice:** calm, credible, encouraging. The learner is the hero. "You" to the learner, "we" as the organization. Never "Trailhead," "Trailblazer," or "Ohana."
+6. **Voice:** calm, credible, encouraging. The learner is the hero. "You" to the learner, "we" as the organization. Never "Trailhead," "Trailblazer," or "Ohana" in program or product offerings or as our own branding; naming Salesforce's Trailhead site or the Trailblazer Community is fine.
 7. **Sentence case** for body and UI. Title Case only for proper program names.
 8. **Hover darkens; press shrinks slightly.** Transitions are quick fades, no bounce.
 
